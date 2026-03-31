@@ -1,0 +1,22 @@
+/*Isabela Araujo Almeida Barreto
+Construir um algoritmo que leia um número inteiro e imprime a 
+sequência*/
+import java.util.Scanner;
+
+public class While3 {
+    public static void main(String[] args) {
+        Scanner scanner = new Scanner(System.in);
+
+        System.out.print("Digite um número inteiro: ");
+        int limite = scanner.nextInt();
+
+        int valor = 1;
+
+        while (valor <= limite) {
+            System.out.print(valor + " ");
+            valor = valor * 2;
+        }
+
+        scanner.close();
+    }
+}

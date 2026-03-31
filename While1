@@ -1,0 +1,10 @@
+/*Isabela Araujo Almeida Barreto
+Escreva um algoritmo que imprima a sequência do número 100 ao 200.*/
+
+public class While1 {
+    public static void main(String[] args) {
+        for (int i = 100; i <= 200; i++) {
+            System.out.println(i);
+        }
+    }
+}
